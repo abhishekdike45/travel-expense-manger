@@ -119,6 +119,30 @@ streamlit run app.py
 - Cloud Database Integration
 - Mobile-Friendly Interface
 
+
+## Application Screenshots
+
+### Login
+![Login page](screenshots/login.png)
+
+### Dashboard
+![Dashboard overview](screenshots/dashboard.png)
+
+### Trip budget alerts
+![Trip budget alerts](screenshots/budget_alerts.png)
+
+### Add a trip
+![Add new trip](screenshots/add_trip.png)
+
+### View and filter expenses
+![View and filter expenses](screenshots/view_expenses.png)
+
+### Update an expense
+![Update travel expense](screenshots/update_expense.png)
+
+### Mileage tracking and fuel calculator
+![Mileage tracking](screenshots/mileage_tracking.png)
+
 👨‍💻 Developer
 
 Abhishek Dike
@@ -127,9 +151,4 @@ GitHub: https://github.com/abhishekdike45
 
 Project Repository: https://github.com/abhishekdike45/travel-expense-tracker
 
----
 
-⭐ If you like this project, please consider giving it a star!
-
-Built with Python, Streamlit, MySQL & Plotly.# travel-expense-tracker
-A Travel Expense Tracker built using Python, MySQL, Streamlit, and Plotly to manage and analyze travel expenses
